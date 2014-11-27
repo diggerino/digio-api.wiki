@@ -1,4 +1,4 @@
-###0.1.7
+###0.1.7 (2014-11-27)
 * Use *request* built in JSON parsing, https://github.com/tmn/digio-api/pull/1 - thanks [ablankenship10](https://github.com/ablankenship10)
 
 ###0.1.6 
