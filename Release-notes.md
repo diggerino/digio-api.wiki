@@ -1,3 +1,10 @@
+###1.0.0 (2015-06-13)
+* Refactored entire module library to support easier handling of optional arguments, pagination and newly added filters.
+* Pagination support
+* Filter support
+* Added droplet neighbour endpoints
+* Added upgrade endpoint for droplets
+
 ###0.1.8 (2014-12-27)
 * Fix: Support API returning undefined body on Droplet Destroy, https://github.com/tmn/digio-api/pull/2
 
